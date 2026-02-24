@@ -12,7 +12,7 @@ from twilio.twiml.messaging_response import MessagingResponse
 app = Flask(__name__)
 
 # ─── Config ────────────────────────────────────────────────────────────────────
-DATA_FILE = os.path.join(os.path.dirname(__file__), "../data/bookings.json")
+DATA_FILE = os.path.join(os.path.dirname(__file__), "data/bookings.json")
 
 MATCHES = [
     {"id": "m1", "time": "7:00 AM",  "label": "Morning Match"},
